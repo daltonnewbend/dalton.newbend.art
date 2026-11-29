@@ -1,0 +1,9 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.folder == "content/fictionaries"
+    sort:
+      - property: file.ctime
+        direction: DESC
